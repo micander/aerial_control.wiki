@@ -15,3 +15,7 @@ src
 * system - High level control and state machines for generic robots of various types (rocket, multirotor, etc.)
 * util - Small macros and functions useful for inclusion in multiple places
 * variant - Abstract classes for various physical interface types (SPI, PWM, etc.)
+variants - Build configs and code for specific robot models and individual physical robots
+* platforms - Build configs and code for various types of dev boards and generic robot types
+* units - Build configs and code for individual named, physical robots
+* \*.config - Tup variant config files for individual units (robots)
